@@ -1,0 +1,11 @@
+.DS_Store
+*.app/
+*.dSYM/
+*.zip
+*.o
+.build/
+build/
+DerivedData/
+Keytone.iconset/
+panel0.png
+panel1.png
